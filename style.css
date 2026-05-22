@@ -1,0 +1,36 @@
+body {
+  background: #b7e7cc;
+  font-family: fantasy;
+  text-align:center;
+}
+p {
+  color: black;
+}
+h1 {
+  font-weight: bold;
+}
+
+img{
+  width=1px;
+  margin=10px;
+  border-color: #015a01;
+  border: dotted;
+}
+
+h3{
+  text-align: left;
+}
+
+ul{
+  text-align: left
+}
+
+#grad {
+  background-image: linear-gradient(to bottom, #025300, #afe6ab);
+}
+#grad1 {
+  height:900px;
+    width:3000px;
+    background-color: red; /* For browsers that do not support gradients */
+  background-image: linear-gradient(to bottom, #025300, #afe6ab);
+}
